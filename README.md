@@ -1,42 +1,75 @@
 # Hi, I'm Reza Abbasi 👋
 
-## Backend Developer | Python | Automation | API Development
+### Backend Developer | Python Engineer | Automation Specialist
 
-I build scalable backend systems, automation tools, and API-driven applications.
+I build scalable backend systems, API-driven applications, automation platforms, and SaaS solutions.
 
-## 🚀 Skills
+I enjoy designing clean architectures, solving complex problems, and turning ideas into reliable software.
 
-- Python
-- FastAPI
-- Django
-- PHP
-- REST API
-- PostgreSQL
-- Docker
-- Linux
-- Git
-- n8n Automation
-- WordPress Development
+---
+
+## 🚀 About Me
+
+- 💻 Backend Developer focused on Python and API development
+- ⚡ Building automation systems and SaaS platforms
+- 🔗 Experienced with REST APIs and third-party integrations
+- 🐳 Working with Docker and Linux environments
+- 🤖 Creating workflow automation with modern tools
+
+---
+
+## 🛠 Tech Stack
+
+### Backend
+<p>
+<img src="https://skillicons.dev/icons?i=python,fastapi,django,php,nodejs" />
+</p>
+
+### Database & Infrastructure
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,linux,nginx" />
+</p>
+
+### Tools & Others
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,wordpress" />
+</p>
+
+---
 
 ## 🔥 Featured Projects
 
 ### 💳 Central Wallet
-Crypto payment gateway SaaS platform with API integration.
+A crypto payment gateway SaaS platform with API integration, merchant dashboards, and automated payment tracking.
 
 ### 🤖 Telegram Automation Engine
-Automation tools for Telegram workflows and message management.
+A flexible automation framework for Telegram workflows, scheduling, and messaging systems.
 
 ### ⚡ Payment Verification System
-API-based payment tracking and transaction verification.
+API-based transaction verification and automated payment confirmation platform.
 
-## 🛠 What I Build
+### 🏢 ERP Automation Solutions
+Business workflow automation and system integrations.
 
-- Backend Applications
-- SaaS Platforms
-- Automation Systems
-- API Integrations
-- AI-powered Workflows
+---
 
-## 📫 Contact
+## 📊 GitHub Stats
 
-Telegram: @rezabkg1
+<p>
+<img src="https://github-readme-stats.vercel.app/api?username=rezaabbasi-dev&show_icons=true&theme=transparent" />
+</p>
+
+<p>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rezaabbasi-dev&layout=compact&theme=transparent" />
+</p>
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/rezaabbasi-dev
+- telegram: @rezabkg1
+
+---
+
+⭐ Always learning, building, and improving.
