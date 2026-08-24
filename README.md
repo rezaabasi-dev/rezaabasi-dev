@@ -113,21 +113,19 @@ Experience in:
 ## 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=rezaabbasi-dev&show_icons=true&hide_border=true&theme=transparent" />
+<img src="https://github-readme-stats.vercel.app/api?username=rezaabbasi-dev&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" />
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rezaabbasi-dev&layout=compact&hide_border=true&theme=transparent" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rezaabbasi-dev&layout=compact&hide_border=true" />
 </p>
 
 ---
 
 ## 📫 Connect With Me
 
-GitHub:
-https://github.com/rezaabbasi-dev
-telegram:
-https://t.me/rezabkg1
+- GitHub: https://github.com/rezaabbasi-dev
+- Telegram: https://t.me/rezabkg1
 
 ---
 
