@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Reza Abbasi 👋
 
-<!--
-**rezaabasi-dev/rezaabasi-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Backend Developer | Python | Automation | API Development
 
-Here are some ideas to get you started:
+I build scalable backend systems, automation tools, and API-driven applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+
+- Python
+- FastAPI
+- Django
+- PHP
+- REST API
+- PostgreSQL
+- Docker
+- Linux
+- Git
+- n8n Automation
+- WordPress Development
+
+## 🔥 Featured Projects
+
+### 💳 Central Wallet
+Crypto payment gateway SaaS platform with API integration.
+
+### 🤖 Telegram Automation Engine
+Automation tools for Telegram workflows and message management.
+
+### ⚡ Payment Verification System
+API-based payment tracking and transaction verification.
+
+## 🛠 What I Build
+
+- Backend Applications
+- SaaS Platforms
+- Automation Systems
+- API Integrations
+- AI-powered Workflows
+
+## 📫 Contact
+
+Telegram: @yourusername
