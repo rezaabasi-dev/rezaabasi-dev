@@ -113,7 +113,7 @@ Experience in:
 
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/rezaabbasi-dev
+- GitHub: https://github.com/rezaabasi-dev
 - Telegram: https://t.me/rezabkg1
 
 ---
